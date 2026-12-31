@@ -1,0 +1,332 @@
+[
+  {
+    "id": "goose",
+    "name": "大白鹅",
+    "faction": "goose"
+  },
+  {
+    "id": "canadian",
+    "name": "加拿大鹅",
+    "faction": "goose"
+  },
+  {
+    "id": "vigilante",
+    "name": "正义使者",
+    "faction": "goose"
+  },
+  {
+    "id": "medium",
+    "name": "通灵者",
+    "faction": "goose"
+  },
+  {
+    "id": "mortician",
+    "name": "殡仪员",
+    "faction": "goose"
+  },
+  {
+    "id": "birdwatcher",
+    "name": "观鸟者",
+    "faction": "goose"
+  },
+  {
+    "id": "sheriff",
+    "name": "警长",
+    "faction": "goose"
+  },
+  {
+    "id": "duck",
+    "name": "鸭子",
+    "faction": "duck"
+  },
+  {
+    "id": "spy",
+    "name": "间谍",
+    "faction": "duck"
+  },
+  {
+    "id": "hitman",
+    "name": "专业杀手",
+    "faction": "duck"
+  },
+  {
+    "id": "dodo",
+    "name": "呆呆鸟",
+    "faction": "neutral"
+  },
+  {
+    "id": "vulture",
+    "name": "秃鹫",
+    "faction": "neutral"
+  },
+  {
+    "id": "falcon",
+    "name": "猎鹰",
+    "faction": "neutral"
+  },
+  {
+    "id": "detector",
+    "name": "探测员",
+    "faction": "goose"
+  },
+  {
+    "id": "tracker",
+    "name": "跟踪者",
+    "faction": "goose"
+  },
+  {
+    "id": "engineer",
+    "name": "工程师",
+    "faction": "goose"
+  },
+  {
+    "id": "soldier",
+    "name": "士兵",
+    "faction": "goose"
+  },
+  {
+    "id": "gravy",
+    "name": "肉汁",
+    "faction": "goose"
+  },
+  {
+    "id": "ninja",
+    "name": "忍者",
+    "faction": "duck"
+  },
+  {
+    "id": "avenger",
+    "name": "复仇者",
+    "faction": "goose"
+  },
+  {
+    "id": "detective",
+    "name": "侦探",
+    "faction": "goose"
+  },
+  {
+    "id": "astral",
+    "name": "星界行者",
+    "faction": "goose"
+  },
+  {
+    "id": "coroner",
+    "name": "法医",
+    "faction": "goose"
+  },
+  {
+    "id": "invisible",
+    "name": "隐形鸭",
+    "faction": "duck"
+  },
+  {
+    "id": "shapeshifter",
+    "name": "变形者",
+    "faction": "duck"
+  },
+  {
+    "id": "thief",
+    "name": "身份窃贼",
+    "faction": "duck"
+  },
+  {
+    "id": "bomber",
+    "name": "炸弹王",
+    "faction": "duck"
+  },
+  {
+    "id": "assassin",
+    "name": "刺客",
+    "faction": "duck"
+  },
+  {
+    "id": "eater",
+    "name": "食鸟鸭",
+    "faction": "duck"
+  },
+  {
+    "id": "witchdoctor",
+    "name": "巫医",
+    "faction": "duck"
+  },
+  {
+    "id": "raider",
+    "name": "掠夺者",
+    "faction": "duck"
+  },
+  {
+    "id": "sniper",
+    "name": "狙击手",
+    "faction": "duck"
+  },
+  {
+    "id": "pelican",
+    "name": "鹈鹕",
+    "faction": "neutral"
+  },
+  {
+    "id": "pigeon",
+    "name": "鸽子",
+    "faction": "neutral"
+  },
+  {
+    "id": "cuckoo",
+    "name": "布谷鸟",
+    "faction": "neutral"
+  },
+  {
+    "id": "lover",
+    "name": "恋人",
+    "faction": "goose"
+  },
+  {
+    "id": "persuader",
+    "name": "说客",
+    "faction": "goose"
+  },
+  {
+    "id": "magpie",
+    "name": "喜鹊",
+    "faction": "neutral"
+  },
+  {
+    "id": "raven",
+    "name": "渡鸦",
+    "faction": "neutral"
+  },
+  {
+    "id": "grandpa",
+    "name": "爷爷",
+    "faction": "neutral"
+  },
+  {
+    "id": "celebrity",
+    "name": "网红",
+    "faction": "goose"
+  },
+  {
+    "id": "mimic",
+    "name": "模仿者",
+    "faction": "goose"
+  },
+  {
+    "id": "adventurer",
+    "name": "冒险家",
+    "faction": "goose"
+  },
+  {
+    "id": "survivalist",
+    "name": "生存主义者",
+    "faction": "goose"
+  },
+  {
+    "id": "scapegoat",
+    "name": "替罪者",
+    "faction": "goose"
+  },
+  {
+    "id": "luciddreamer",
+    "name": "清醒梦者",
+    "faction": "goose"
+  },
+  {
+    "id": "demonhunter",
+    "name": "恶魔猎手",
+    "faction": "goose"
+  },
+  {
+    "id": "silent",
+    "name": "静语者",
+    "faction": "duck"
+  },
+  {
+    "id": "alien",
+    "name": "异形",
+    "faction": "duck"
+  },
+  {
+    "id": "mime",
+    "name": "默剧演员",
+    "faction": "duck"
+  },
+  {
+    "id": "sinner",
+    "name": "食罪者",
+    "faction": "duck"
+  },
+  {
+    "id": "duel_dodo",
+    "name": "决斗呆呆鸟",
+    "faction": "neutral"
+  },
+  {
+    "id": "jinji",
+    "name": "锦鸡",
+    "faction": "neutral"
+  },
+  {
+    "id": "superpower",
+    "name": "超能力者",
+    "faction": "duck"
+  },
+  {
+    "id": "awaken_detector",
+    "name": "觉醒探测员",
+    "faction": "goose"
+  },
+  {
+    "id": "awaken_bomber",
+    "name": "觉醒炸弹王",
+    "faction": "duck"
+  },
+  {
+    "id": "awaken_pigeon",
+    "name": "觉醒鸽子",
+    "faction": "neutral"
+  },
+  {
+    "id": "cupid",
+    "name": "丘比特",
+    "faction": "duck"
+  },
+  {
+    "id": "poisoner",
+    "name": "投毒者",
+    "faction": "duck"
+  },
+  {
+    "id": "clown",
+    "name": "小丑",
+    "faction": "duck"
+  },
+  {
+    "id": "crow",
+    "name": "乌鸦",
+    "faction": "neutral"
+  },
+  {
+    "id": "awaken_tracker",
+    "name": "觉醒跟踪者",
+    "faction": "goose"
+  },
+  {
+    "id": "awaken_sniper",
+    "name": "觉醒狙击手",
+    "faction": "duck"
+  },
+  {
+    "id": "awaken_falcon",
+    "name": "觉醒猎鹰",
+    "faction": "neutral"
+  },
+  {
+    "id": "killer",
+    "name": "杀手",
+    "faction": "duck"
+  },
+  {
+    "id": "priest",
+    "name": "牧师",
+    "faction": "duck"
+  }
+]

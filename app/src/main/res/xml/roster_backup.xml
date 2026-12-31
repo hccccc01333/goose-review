@@ -1,0 +1,3 @@
+<full-backup-content>
+    <exclude domain="sharedpref" path="match_rosters.xml"/>
+</full-backup-content>

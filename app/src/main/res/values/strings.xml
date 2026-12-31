@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">对局手记</string>
+    <string name="engineer_map_guide">看到紧急任务提醒后，请手动打开游戏地图。识别到红圈后会自动记录，地图由你关闭。</string>
+</resources>
